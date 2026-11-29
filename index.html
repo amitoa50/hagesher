@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הגשר – מסלול אישי לכישורים דיגיטליים</title>
+  <meta name="description" content="שאלון קצר או מודעת דרושים – ומקבלים מסלול לימוד אישי עם מדריכים וקישורים חינמיים בעברית.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌉</text></svg>">
+</head>
+<body>
+  <a class="skip-link" href="#main">דלג לתוכן</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="logo" aria-label="הגשר – דף הבית">
+        <span class="logo-icon" aria-hidden="true">🌉</span>
+        <span class="logo-text">הגשר</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="פתיחת תפריט">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="ניווט ראשי">
+        <a href="#/" data-nav="home">ראשי</a>
+        <a href="#/quiz" data-nav="quiz">השאלון</a>
+        <a href="#/path" data-nav="path">המסלול שלי</a>
+        <a href="#/guides" data-nav="guides">כל המדריכים</a>
+        <a href="#/about" data-nav="about">על הפרויקט</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <noscript><p class="notice">האתר צריך JavaScript כדי לעבוד. אפשר להפעיל אותו בהגדרות הדפדפן.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>הגשר – פרויקט לימודי. המדריכים נכתבו במילים שלנו, והקישורים מובילים לאתרים חיצוניים (רשמיים, קורסים חינמיים וסרטוני יוטיוב).</p>
+      <p class="muted">הקישורים נבדקו בנובמבר 2026. כלים דיגיטליים משתנים מהר – אם משהו נראה אחרת, זה טבעי.</p>
+    </div>
+  </footer>
+
+  <!-- צ'אט-בוט -->
+  <button id="bot-toggle" class="bot-toggle" aria-expanded="false" aria-controls="bot-panel" aria-label="פתיחת העוזר">💬<span>שאלות? דברו איתי</span></button>
+  <section id="bot-panel" class="bot-panel" hidden aria-label="עוזר האתר">
+    <header class="bot-header">
+      <strong>🤖 גשרון – העוזר של האתר</strong>
+      <button id="bot-close" class="bot-close" aria-label="סגירת העוזר">✕</button>
+    </header>
+    <div id="bot-log" class="bot-log" aria-live="polite"></div>
+    <div id="bot-quick" class="bot-quick"></div>
+    <form id="bot-form" class="bot-form">
+      <label for="bot-input" class="sr-only">כתבו שאלה</label>
+      <input id="bot-input" type="text" autocomplete="off" placeholder="כתבו שאלה, למשל: מה זה Claude?">
+      <button type="submit">שלח</button>
+    </form>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data/guides.js"></script>
+  <script src="js/data/roles.js"></script>
+  <script src="js/data/questions.js"></script>
+  <script src="js/data/stats.js"></script>
+  <script src="js/data/bot.js"></script>
+  <script src="js/matcher.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
